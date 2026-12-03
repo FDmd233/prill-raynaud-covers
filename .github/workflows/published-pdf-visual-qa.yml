@@ -1,9 +1,10 @@
-name: Retain published PDF for independent visual QA
+name: Verify archived PDF checksums
 on:
   push:
-    branches: [main]
+    branches: [main, 'research-revision/archive-integrity-20261203']
     paths:
       - '.github/workflows/published-pdf-visual-qa.yml'
+      - 'CHECKSUMS.sha256'
       - 'output/pdf/Prill_Raynaud.pdf'
       - 'output/pdf/Prill_Raynaud_Chinese.pdf'
   workflow_dispatch:
@@ -17,14 +18,13 @@ jobs:
     steps:
       - name: Checkout published files
         uses: actions/checkout@v4
-      - name: Verify PDF files are present
+      - name: Check both PDF SHA-256 digests
         shell: bash
         run: |
           set -euo pipefail
           test -s 'output/pdf/Prill_Raynaud.pdf'
-          sha256sum 'output/pdf/Prill_Raynaud.pdf'
           test -s 'output/pdf/Prill_Raynaud_Chinese.pdf'
-          sha256sum 'output/pdf/Prill_Raynaud_Chinese.pdf'
+          sha256sum --strict -c CHECKSUMS.sha256
       - name: Retain exact published PDF bytes
         uses: actions/upload-artifact@v4
         with:
