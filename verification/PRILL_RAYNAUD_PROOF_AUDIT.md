@@ -45,12 +45,11 @@ connection or an explicit theta structure.
 Put $n=g$, $r=g^g$, and $R=R_g$. Then $\mu(R)=1$,
 $\deg R=r$.
 
-The degree-$-1$ solutions $M^{\otimes r}\simeq(\det R)^{-1}$
+The solutions of degree $-1$ $M^{\otimes r}\simeq(\det R)^{-1}$
 form a torsor under $J[r]$ and hence number exactly $r^{2g}$.
 
 If $H^0(C,R\otimes M)\ne0$, then the nonzero map
-$M^{-1}\to R$ has saturated image a degree-$\ge1$ line
-subbundle. Semistability of $R$ bounds its degree by $1$;
+$M^{-1}\to R$ has saturated image a line subbundle of degree at least one. Semistability of $R$ bounds its degree by $1$;
 therefore the image is precisely $M^{-1}$.
 
 Fix any Jordan--Hölder filtration of the semistable bundle $R$.
@@ -146,7 +145,7 @@ This July 2026 PDF uses a determinant-normalized
 semi**stable** Raynaud bundle plus a finite Galois
 closure. It does **not** use or assume the later
 explicit Schrödinger/Heisenberg local system, its
-degree-$g^{g+1}$ non-Galois cover, or the
+non-Galois cover of degree $g^{g+1}$, or the
 genus-two degree-five example. There is **no
 circular reliance** between the proof above
 and those later strengthened constructions.
