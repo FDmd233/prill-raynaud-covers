@@ -1,9 +1,10 @@
 name: Verify archived PDF checksums
 on:
   push:
-    branches: [main, 'research-revision/archive-integrity-20261203']
+    branches: [main, 'research-revision/archive-integrity-20261203', 'research-revision/formulas-20261203']
     paths:
       - '.github/workflows/published-pdf-visual-qa.yml'
+      - 'verification/**'
       - 'CHECKSUMS.sha256'
       - 'README.md'
       - 'verification/PRILL_RAYNAUD_PROOF_AUDIT.md'

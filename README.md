@@ -12,7 +12,7 @@ This repository contains a short preprint on Prill's problem for smooth projecti
 - [First archived version: `v1.0.0-preprint`](https://github.com/FDmd233/prill-raynaud-covers/tree/v1.0.0-preprint), dated 10 July 2026.
 - [Current release: `v1.0.1-preprint`](https://github.com/FDmd233/prill-raynaud-covers/releases/tag/v1.0.1-preprint), published on 10 July 2026.
 
-The archived LaTeX sources and build scripts are in [`source/` at `v1.0.1-preprint`](https://github.com/FDmd233/prill-raynaud-covers/tree/v1.0.1-preprint/source), alongside the [historical checksums](https://github.com/FDmd233/prill-raynaud-covers/blob/v1.0.1-preprint/CHECKSUMS.sha256). On the current branch, [`CHECKSUMS.sha256`](CHECKSUMS.sha256) records the two published PDF files under their current names. The automated check verifies those exact bytes; it does not rebuild the tagged sources or check the proof.
+The [archived LaTeX sources](https://github.com/FDmd233/prill-raynaud-covers/tree/v1.0.1-preprint/source), [build script](https://github.com/FDmd233/prill-raynaud-covers/blob/v1.0.1-preprint/build.ps1), and [historical checksums](https://github.com/FDmd233/prill-raynaud-covers/blob/v1.0.1-preprint/CHECKSUMS.sha256) are retained at `v1.0.1-preprint`. On the current branch, [`CHECKSUMS.sha256`](CHECKSUMS.sha256) records the two published PDF files under their current names. The automated check verifies those exact bytes; it does not rebuild the tagged sources or check the proof.
 
 Citation metadata is available in [`CITATION.cff`](CITATION.cff).
 
