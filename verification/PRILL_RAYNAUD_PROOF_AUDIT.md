@@ -15,19 +15,19 @@ journal peer review.
 ## External inputs (theorems used, not asserted to be reproved here)
 
 Let $C/\mathbb C$ be a smooth projective connected curve of genus
-$g\ge2$, $J=\operatorname{Jac}(C)$, and $R_n$ the restriction to
+$g\ge2$, $J=\mathrm{Jac}(C)$, and $R_n$ the restriction to
 $C$ of Raynaud's Fourier--Mukai bundle for
 $\mathcal O_J(n\Theta)$. The required facts are
 
 1. $R_n$ is semistable of rank $n^g$, slope $g/n$, and
    $H^0(C,R_n\otimes\alpha)\ne0$ for every
-   $\alpha\in\operatorname{Pic}^0(C)$.
-2. For the ambient bundle $E_n$, the isogeny pullback satisfies
+   $\alpha\in\mathrm{Pic}^0(C)$.
+For the ambient bundle $E_n$, the isogeny pullback satisfies
 
-   ```math
-   [n]^*E_n\simeq\mathcal O_J(n\Theta)\otimes
-      H^0(J,\mathcal O_J(n\Theta))^\vee.
-   ```
+```math
+[n]^*E_n\simeq\mathcal O_J(n\Theta)\otimes
+H^0(J,\mathcal O_J(n\Theta))^\vee.
+```
 
 Raynaud, *Sections des fibrés vectoriels sur une courbe* (1982),
 Section 3, supplies the construction:
@@ -69,7 +69,7 @@ For $V=R\otimes M$, this ensures simultaneously
 H^0(C,V)=0,\qquad H^0(C,V(p))\ne0\quad(\forall p\in C).
 ```
 
-The last assertion uses $M(p)\in\operatorname{Pic}^0(C)$
+The last assertion uses $M(p)\in\mathrm{Pic}^0(C)$
 and the Raynaud support property, and is independent of the
 choice of good $M$.
 
@@ -122,7 +122,7 @@ $H^0(C,W(p))>0$ for every $p$.
 
 ## Check of Theorem 1.1: permutation regular-representation argument
 
-Let $G=\operatorname{im}\rho_W$, and let $X\to C$
+Let $G=\mathrm{im}\rho_W$, and let $X\to C$
 correspond to $\ker\rho_W$. This is connected,
 finite étale and Galois, with deck group $G$.
 The regular $G$-module contains the trivial
