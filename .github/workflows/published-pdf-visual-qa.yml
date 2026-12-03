@@ -5,6 +5,8 @@ on:
     paths:
       - '.github/workflows/published-pdf-visual-qa.yml'
       - 'CHECKSUMS.sha256'
+      - 'README.md'
+      - 'verification/PRILL_RAYNAUD_PROOF_AUDIT.md'
       - 'output/pdf/Prill_Raynaud.pdf'
       - 'output/pdf/Prill_Raynaud_Chinese.pdf'
   workflow_dispatch:
