@@ -1,6 +1,6 @@
 # Prill-Exceptional Étale Covers from Raynaud Bundles
 
-This repository contains a short preprint on Prill's problem for smooth projective complex curves. For every curve of genus $g\ge 2$, it constructs a connected finite étale Galois cover for which every fibre divisor \(f^{-1}(p)\) has \(h^0(X,\mathcal O_X(f^{-1}(p)))\ge2\). The theorem does not assert an optimal degree or a basepoint-free pencil.
+This repository contains a short preprint on Prill's problem for smooth projective complex curves. For every curve of genus $g\ge 2$, it constructs a connected finite étale Galois cover for which every fibre divisor $f^{-1}(p)$ has $h^0(X,\mathcal O_X(f^{-1}(p)))\ge2$. The theorem does not assert an optimal degree or a basepoint-free pencil.
 
 ## Manuscripts
 
